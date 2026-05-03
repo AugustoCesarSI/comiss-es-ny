@@ -1,0 +1,325 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Saira', sans-serif;
+}
+
+/* VARIÁVEIS */
+:root {
+    --bg: #0f0f0f;
+    --bg-secondary: #1a1a1a;
+    --primary: #5d80f1;
+    --primary-dark: #6673e6;
+    --text: #ffffff;
+    --text-secondary: #b3b3b3;
+}
+
+/* BODY */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* HEADER */
+.header {
+    background: var(--bg-secondary);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 24px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* HERO COM IMAGEM */
+/* HERO COM IMAGEM */
+.hero {
+    background: url("img/ganyu.jpg") center/cover no-repeat;
+
+    min-height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5); /* pode ajustar */
+}
+
+.hero * {
+    position: relative;
+    z-index: 1;
+}
+
+/* GARANTE QUE TEXTO FIQUE NA FRENTE */
+.hero * {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+}
+
+/* BOTÕES */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+    transform: scale(1.05);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid var(--primary);
+}
+
+.btn-secondary:hover {
+    background: var(--primary);
+}
+
+/* HERO BUTTONS */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* SEÇÕES */
+section h2 {
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+/* SOBRE */
+.sobre p {
+    color: var(--text-secondary);
+    max-width: 700px;
+    margin-bottom: 16px;
+    line-height: 1.7;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--bg-secondary);
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border: 1px solid var(--primary);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card span {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+/* DIFERENCIAIS */
+.features {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background: var(--bg-secondary);
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+}
+
+/* CONTATO */
+.contato p {
+    color: var(--text-secondary);
+}
+/* TIKTOK */
+.btn-tiktok {
+     background: black;
+    border: 2px solid #eb2b65;
+    color: white;
+}
+
+.btn-tiktok:hover {
+    background: #ff0050;
+}
+.btn-twitch {
+    background: black;
+    border: 2px solid #9a23fc;
+    color: white;
+}
+
+.btn-twitch:hover {
+    background: #9146FF;
+}
+
+.btn-whatsapp {
+    background: black;
+    border: 2px solid #12f872;
+    color: white;
+}
+
+.btn-whatsapp:hover {
+    background: #1ebe5d;
+}
+
+.btn-gmail {
+    background: black;
+    border: 2px solid #EA4335;
+    color: white;
+}
+
+.btn-gmail:hover {
+    background: #EA4335;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--bg-secondary);
+    margin-top: 40px;
+    color: var(--text-secondary);
+}
+
+/* PREÇOS */
+.precos h2 {
+    margin-bottom: 20px;
+}
+
+/* ACCORDION */
+.accordion-item {
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 15px;
+    background: var(--bg-secondary);
+    color: var(--text);
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.accordion-header:hover {
+    background: var(--primary);
+}
+
+.accordion-content {
+    background: #141414;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    padding: 0 15px;
+}
+
+.accordion-content p {
+    padding: 10px 0;
+    border-bottom: 1px solid #222;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 300px;
+    padding: 10px 15px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+}
